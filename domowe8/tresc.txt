@@ -1,0 +1,28 @@
+Dane są poniższe zależności dziedziczenia klas:
+ 
+
+    klasa P dziedziczy po klasie A oraz po klasie B
+    klasa A oraz klasa B dziedziczą po klasach C oraz D
+    klasa C oraz klasa D dziedziczą po klasie X
+
+    Dobrać parametry dziedziczeń tak, by w zależności od owych parametrów obiekt klasy P obejmował ilość powtórzeń składowych klasy X wynoszącą od 5 do 0.
+    Uwaga (niemal oczywisty, częsty tekst). Dla kogoś kto zapozna się choćby z podstawami, zadanie (w każdej z sześciu wersji) jest dość banalne. Tak banalne, że wrzucone do dowolnego AI pozwoli bez problemu uzyskać kody odpowiedzi. Ale jak zwykle, nie chodzi o odpowiedź dla konkretnego układu zależności dziedziczeń , tylko o opanowanie umiejętności radzenia sobie dla podobnych wymogów. Więcej klas, więcej dziedziczeń, różne uwarunkowania.
+
+Zaimplementować klasę działań na ułamkach.
+
+    Wymagane warunki pamiętania danych:
+        Zawsze w postaci wzajemnie pierwszych licznika i mianownika.
+        Dla wybranej wersji znaków licznika i mianownika mieć uzasadnienie. Wybór nie może być przypadkowy.
+    Wymagane przeładowania operatorów;
+        Wyjścia.
+        Wejścia.
+        Arytmetyczne +,-,*,/, % - uogólnione modulo oraz przeciwność (-). Szczególnie ważny  jest %.
+        Dwa wybrane przeładowania arytmetycznych operatorów kompozycyjnych.
+        Inkrementacji i dekrementacji w  wersjach postfiksowych i prefiksowych o dowolnym niebanalnym działaniu. Wybór działania MUSI również mieć jakieś uzasadnienie.
+        Bitowe shifty  o dowolnym niebanalnym działaniu - również z uzasadnionym wyborem, a nie tylko po to, żeby był dla odfajkowania zrobienia zadania.
+        Relacyjne.
+        Podstawienia.
+    Przemyśleć rozwiązanie problemu zerowego mianownika. Postarać się tak rozwiązać problem by się nie wywalało i jednocześnie z wykorzystaniem dotychczasowej wiedzy z wykładu
+    Rozwiązanie powinno obejmować w miarę kompletne testy dla każdego przeładowania.
+
+    I jeszcze jak w poprzednim zadaniu. Zadanie jest ELEMENTRANE, klasyczne itd.  i zwykły google poda kody. Ale gotowe rozwiązanie nie nauczy zwracania uwagi na zależności konieczne do uwzględnienia gdyby zadanie było podobne, ale jednak inne. Zatem ze wszelkich powodów należy zrobić samemu.

@@ -1,0 +1,16 @@
+
+    Jedno z zadań list przepisać tak, by każdy podprogram był w osobnym plik.
+    Dla poniższej struktury z zastąpieniem pytajników własnymi nazwami
+
+    struct ??? {
+        int ???;
+        float ???;
+        char [ ???_SIZE ] ???; // ciąg znakowy bez spacji
+        char ???;
+        unsigned long ???;
+        } ???;
+
+     napisać podprogramy w czystym języku C odczytującey z klawiatury pewną liczbę struktur oraz wypisujący wszystkie wczytane struktury na ekran w liniach i wyrównaniem w pionie (z ewentualnym bonusem za ramki). Wypisanie na ekran musi mieć możliwie najlepszą formę, zatem jżeli znajdą się argumenty za lepszą formą, zastosowana nie jest najlepsza. Ponadto, przy wypisywaniu nie można użyć znaku spacji zarówno w ciągu formatującym, ak i w dodatkowych argumentach funkcji printf.
+
+    Powtórzyć zadanie, ale odczyt z klawiatury zastąpić odczytem z pliku, (wyświetlanie na ekran przechodzi). Dodać wyszukanie konkretnego rekordu w pliku z zamianą zawartości W PLIKU z odrzuceniem warunku spacji w polu tablicy znaków.
+    Jedno z dwóch zadań z list z poprzedniego tygodnia przepisać do czystego C i uzupełnić o podprogram Reverse odwracającey kolejność elementów w liście o podprgram RemoveOdd usuwający co drugi element listy począwszy od pierwszego elementu.

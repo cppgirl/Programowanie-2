@@ -1,0 +1,33 @@
+Z poprzednich zadań pozostają zadania na opracowanie przykładów na niepoprawne działanie przy braku nadpisanych konstruktorów domniemanego, kopiującego oraz destruktora.
+
+    zwykłej (bezparametrowej) kreacji obiektu
+    kreacji obiektu z inicjalizacją
+    kreacji obiektu z argumentem obiektu
+    podstawienia obiektów
+
+Przygotować się z dziedziczenia.
+Odszukać w sieci informacje o zaleceniach dotyczących poprawnego programowania obiektowego o nazwie SOLID
+
+    Single Responsibility Principle,
+    Open-Closed Principle,
+    Liskov Substitution Principle,
+    Interface Segregation Principle,
+    Dependency Inversion Principle
+
+Być w stanie uzasadnić celowość zasad nie poprzez przykłady (jest ich w sieci tysiące), ale jak najbardziej ogólnie (czyli prawdziwiej, sięgając do istoty)Z poprzednich zadań pozostają zadania na opracowanie przykładów na niepoprawne działanie przy braku nadpisanych konstruktorów domniemanego, kopiującego oraz destruktora.
+
+    zwykłej (bezparametrowej) kreacji obiektu
+    kreacji obiektu z inicjalizacją
+    kreacji obiektu z argumentem obiektu
+    podstawienia obiektów
+
+Przygotować się z dziedziczenia.
+Odszukać w sieci informacje o zaleceniach dotyczących poprawnego programowania obiektowego o nazwie SOLID
+
+    Single Responsibility Principle,
+    Open-Closed Principle,
+    Liskov Substitution Principle,
+    Interface Segregation Principle,
+    Dependency Inversion Principle
+
+Być w stanie uzasadnić celowość zasad nie poprzez przykłady (jest ich w sieci tysiące), ale jak najbardziej ogólnie (czyli prawdziwiej, sięgając do istoty)

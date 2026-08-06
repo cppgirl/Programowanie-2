@@ -1,0 +1,12 @@
+W poniższych zadaniach
+
+    Nie wolno używać (póki co) list.
+    We wszystkich zadaniach przewidziane podprogramy świadomi nie mają ściśle określonych typów zwracanych wartości i argumentów. Powinny być zrobione możliwie najlepiej.
+
+Zadanie 1
+Zaimplementować program pozwalający dla dowolnie dużego zbioru bytów identyfikowanych daną typu string dodawać dowolnie duży zestaw danych liczbowych (wystarczy typ int). Nazwy koniecznych podprogramów: AddItem, AddNumber, RemoveItem, PrintItem. 
+Zadanie 2
+Zaimplementować obsługę dowolnie dużej macierzy trójkątnej górnej elementów typu int. Wymagane podprogramy: AddRow - dodaj górny wiersz elementów dłuższy o jeden element od aktualnie najdłuższego wiersza, AddColumn - dodaj pierwszy wiersz elementów dłuższy o jeden element od dotychczasowej pierwszej kolumny. RemoveRow - usuń pierwszy wiersz, RemoveColumn - usuń pierwszą kolumnę, PrintMatrix - wyświetl macierz
+Zadanie 3
+Zaimplementować kolejkę FIFO w buforze cyklicznym bez ograniczenia ilości elementów. Mówiąc inaczej, kiedy w tradycyjnej implementacji tablicowej zapełnienie tablicy (rozpoznawane funkcją Full) zwraca wartość uniemożliwającą dodawanie nowego elementy w implementacji wymaganej następuje alokacja większej tablicy (i w konsekwencji funkcja Full nie występuje). Konieczne podprogramy: Enqueue - dodanie elementu, Dequeue - usunięcie  elementu, GetFront (pobierz wartość pierwszego elementu), IsEmpty (określ pustość kolejki). Kolejka może obejmować elementy dowolnego ustalonego typu, ale nigdzie w całym programie nie można skorzystać z jakichkolwiek szczególnych cech wybranego typu. 
+Zadania z list niebawem

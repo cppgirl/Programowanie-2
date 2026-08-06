@@ -1,0 +1,13 @@
+Zapisać coś do pliku (w miarę dużo, ze spacjami  oraz newline'ami) i w tym samym programie odczytać z wyświetleniem na ekranie.
+Istniejący plik zapisać do nowego pliku w odwrotnej kolejności.
+Istniejący plik zapisać do nowego pliku odwracając kolejność znaków w każdej linii.
+Rozdzielić istniejący plik na dwa pliki seriami.
+Połączyć dwa posortowane pliki w jeden.
+Napisać program łączący dwa pliki w jeden w ten sposób, by każde kolejne pojedyncze serie z dwóch plików tworzyły jedną serię w pliku wynikowym.
+Określić użytkowanie pliku w zależności od wszystkich możliwych układów flag (bez flagi binary) uwzględniając:
+
+    Otwarcie pliku nieistniejącego.
+    Możliwość odczytu.
+    Możliwość zapisu.
+    Położenia elementu aktualnego po otwarciu.
+    Możliwość pozycjonowania elementu aktualnego.

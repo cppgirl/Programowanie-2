@@ -1,0 +1,16 @@
+
+
+Zadanie E na BaCy napisać w C++ (Dwuwymiarowa tablica dynamiczna). Niekoniecznie w całości, może być częściowo, ale wykonanie musi obejmować:
+
+    Definicję klasę dla tablicy z zadbaniem o sensowną hermetyzację składowych (skoro już jest)
+    Poprawny konstruktor domyślny
+    Poprawny konstruktor kopiujący
+    Poprawny destruktor,
+    Kilka wybranych poleceń z zadania na  BaCy musi mieć postać metod tworzonej klasy.
+    Kod głównego programu powinien przewidywać:
+        Statyczne  i dynamiczne tworzenie obiektów klasy.
+        Kreację obiektu poprzez konstruktor kopiujący.
+        Przykład niepoprawnego działania przy użyciu nienadpisanego konstruktora domniemanego.
+        Przykład niepoprawnego działania przy użyciu nienadpisanego konstruktora kopiującego.
+        Przykład poprawnie i niepoprawne działającego podstawienia zmiennych obiektowych do siebie.
+

@@ -1,0 +1,25 @@
+Zadania obejmują implementację wybranych operacji listowych dla listy pojedynczo wiązanej lub listy dwukierunkowej  w implementacji wskaźnikowej.
+Dla uproszczenia opisów, element listy nazywany będzie węzłem, pole użyteczne musi nosić nazwę info, pole odniesienia do elementu poprzedzającego musi nosić nazwę prev, zaś pole odniesienia do węzła następującego musi nosić nazwę next.
+Podprogramy dla listy pojedynczo wiązanej:
+
+    AddFirst - dodaje na początek listy nowy węzeł z określoną użyteczną informacją.
+    InsertBefore - wstawia do listy nowy węzeł przed węzłem przekazanym w argumencie i z określoną użyteczną informacją.
+    RemoveFirst - usuwa z listy pierwszy węzeł.
+    RemoveCurrent - usuwa z listy węzeł przekazany argumentem.
+    RemoveBefore - usuwa z listy węzeł poprzedzający węzeł przekazany argumentem
+
+Podprogramy dla listy dwukierunkowej:
+
+    AddLast - dodaje na koniec listy nowy węzeł z określoną użyteczną informacją                                           
+    InsertAfter - wstawia do listy nowy węzeł za węzlem przekazanym w argumencie i z określoną użyteczną informacją
+    RemoveLast - usuwa z listy ostatni węzeł.
+    RemovAfter - usuwa z listy węzeł następujący za węzłem przekazanym argumentem.
+
+Ponadto:
+
+    Zadania są klasyką klasyki informatyki. Dlatego sięganie do materiałów w sieci czy AI, chwały nie przynosi. A raczej jest powodem do wstydu.
+    Rozwiązanie generowane przez AI są w większości poprawne, ale tylko przy ograniczonych wymaganiach dla nie informatyków. Wystarczy odrobinę przycisnąć i przestają być poprawne.
+    Wobec powyższego, zadania muszą być zrobione skrajnie dobrze informatycznie.
+    Treści zadań zostawiają pewną dowolność. W przypadku braku pełnej określoności należy zrobić zadanie z możliwie największym zbiorem możliwych danych. Czyli po prostu zrobić wersję lepszą zamiast gorszej.
+
+Technicznie zadanie ująć w dwóch plikach, osobno dla implementacji każdej z list.
