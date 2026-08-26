@@ -1,0 +1,4 @@
+.cache/
+__cmake_systeminformation/
+build/
+neovim.json
