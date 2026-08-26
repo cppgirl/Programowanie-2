@@ -36,9 +36,29 @@ void WriteToFile() {
 
     fileVar.close();
 }
+
+void reverseFile() {
+    std::fstream inputFile("dataFile_1.txt", std::fstream::in);
+    std::fstream outputFile("reversedFile_1.txt", std::fstream::out);
+    char c = ' ';
+    inputFile.seekg(-1, std::fstream::end);
+    int size = inputFile.tellg();
+    size += 1;
+
+    for (int i = 1; i <= size; i += 1) {
+        inputFile.seekg(-i, std::fstream::end);
+        inputFile.get(c);
+        outputFile << c;
+    }
+
+    outputFile.close();
+    inputFile.close();
+}
+
 int main() {
-    WriteToFile();
-    PrintFile();
+    // WriteToFile();
+    // PrintFile();
+    reverseFile();
 
     return 0;
 }
