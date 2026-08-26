@@ -86,11 +86,38 @@ void reverseLines() {
     inputFile.close();
 }
 
+void divideFile() {
+    std::fstream inputFile("dataFile_1.txt", std::fstream::in);
+    std::fstream outputFile1("serie1.txt", std::fstream::out);
+    std::fstream outputFile2("serie2.txt", std::fstream::out);
+    inputFile.seekg(0, std::fstream::end);
+    int size = inputFile.tellg();
+    inputFile.seekg(0, std::fstream::beg);
+    char c = ' ';
+
+    for (int i = 1; i < size / 2; i += 1) {
+        inputFile.seekg(i, std::fstream::beg);
+        inputFile.get(c);
+        outputFile1 << c;
+    }
+
+    for (int i = size / 2; i < size; i += 1) {
+        inputFile.seekg(i, std::fstream::beg);
+        inputFile.get(c);
+        outputFile2 << c;
+    }
+
+    inputFile.close();
+    outputFile1.close();
+    outputFile2.close();
+}
+
 int main() {
     // WriteToFile();
     // PrintFile();
     // reverseFile();
-    reverseLines();
+    // reverseLines();
+    // divideFile();
 
     return 0;
 }
