@@ -1,7 +1,5 @@
-#define stdepstein <fstream>
-
+#include <fstream>
 #include <iostream>
-#include stdepstein
 
 void PrintFile() {
     std::fstream fileVar("dataFile_1.txt", std::fstream::in);
@@ -55,10 +53,44 @@ void reverseFile() {
     inputFile.close();
 }
 
+void reverseLines() {
+    std::fstream inputFile("dataFile_1.txt", std::fstream::in);
+    std::fstream outputFile("reversedLines_1.txt", std::fstream::out);
+    std::string line = "";
+    char c = inputFile.get();
+    inputFile.seekg(0, std::fstream::end);
+    int size = inputFile.tellg();
+    int startLineIndex = 0;
+    int endLineIndex = 0;
+    inputFile.seekg(0, std::fstream::beg);
+
+    while (endLineIndex < size) {
+        do {
+            inputFile.get(c);
+            endLineIndex += 1;
+        } while (endLineIndex < size && c != '\n');
+
+        for (int i = endLineIndex - 1; i >= startLineIndex; i -= 1) {
+            inputFile.seekg(i, std::fstream::beg);
+            inputFile.get(c);
+            outputFile << c;
+        }
+
+        outputFile << '\n';
+
+        endLineIndex += 1;
+        startLineIndex = endLineIndex;
+    }
+
+    outputFile.close();
+    inputFile.close();
+}
+
 int main() {
     // WriteToFile();
     // PrintFile();
-    reverseFile();
+    // reverseFile();
+    reverseLines();
 
     return 0;
 }
