@@ -1,0 +1,3 @@
+C:/Users/mango/Desktop/P2_lab_solves/domowe3/build/CMakeFiles/zad3.dir
+C:/Users/mango/Desktop/P2_lab_solves/domowe3/build/CMakeFiles/edit_cache.dir
+C:/Users/mango/Desktop/P2_lab_solves/domowe3/build/CMakeFiles/rebuild_cache.dir

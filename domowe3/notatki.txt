@@ -1,0 +1,28 @@
+komentarz do zadania 1
+
+typ string ma 32 bajty
+typ int ma 4 bajty
+zatem dodawanie nowej liczby do zbioru następuje poprzez konkatenacje stringów pierwszy, który reprezentuje cały zbiór i drugi, który jest liczbą, którą dodajemy czyli musi mieć bity odpowiadające danemu intowi
+żeby to zrobić musimy manipulować pojedynczymi bitami w
+zmiennej typu string
+możemy pamiętać ile intów już dodaliśmy do jednego stringa
+w dodatkowej zmiennej
+dodawać będę od najbardziej znaczącego bitu do najmniej (lewo -> prawo)
+ponadto w treści jest mowa o zbiorze, więc zakładam, że każdy element musi być jedyny (nie można dodać więcej niż raz tej samej liczby do zbioru) 
+
+narzuca się też stworzenie struktury
+
+struct Set {
+    std::string representation; <- tutaj będą bity wszystkich liczb
+    int quantity; <- tutaj będziemy pamiętać ile liczb zapisaliśmy
+};
+
+AddItem -> tworzymy zmienną typu struct Set quantity ustawiamy na 0
+
+AddNumber -> tworzymy string, którego bity ustawiamy na te samo co inta, którego chcemy dodać i konkatenujemy go z polem structa representation
+
+RemoveItem -> usuwamy struct ustawiając quantity na 0 lub jeśli używana jest pamięć dynamiczna to używamy destruktora na structcie
+
+RemoveNumber -> warto mieć jakiś podprogram sprawdzający czy w zbiorze istnieje liczba którą chcemy usunąć, jeśli tak przesuwamy porcjami 32 bity, które leżą na prawo od usuwanego, zmniejszamy quantity o 1 chyba, że qunatity było już 1 to wtedy usuwamy struct
+
+

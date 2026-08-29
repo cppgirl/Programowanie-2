@@ -5,6 +5,6 @@ set(CMAKE_CXX_STANDARD_REQUIRED TRUE)
 
 project(zad2 CXX)
 
-add_executable(
+add_executable(zad2
     "${CMAKE_SOURCE_DIR}/main.cpp"
 )
