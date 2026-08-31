@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "C:/Users/mango/Desktop/P2_lab_solves/domowe3/main.cpp" "CMakeFiles/zad3.dir/main.cpp.obj" "gcc" "CMakeFiles/zad3.dir/main.cpp.obj.d"
+  "C:/Users/mango/Desktop/P2_lab_solves/domowe3/matrix.c" "CMakeFiles/zad3.dir/matrix.c.obj" "gcc" "CMakeFiles/zad3.dir/matrix.c.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

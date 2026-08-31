@@ -128,29 +128,29 @@ zad3/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\zad3.dir\build.make CMakeFiles/zad3.dir/build
 .PHONY : zad3/fast
 
-main.obj: main.cpp.obj
-.PHONY : main.obj
+matrix.obj: matrix.c.obj
+.PHONY : matrix.obj
 
 # target to build an object file
-main.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\zad3.dir\build.make CMakeFiles/zad3.dir/main.cpp.obj
-.PHONY : main.cpp.obj
+matrix.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\zad3.dir\build.make CMakeFiles/zad3.dir/matrix.c.obj
+.PHONY : matrix.c.obj
 
-main.i: main.cpp.i
-.PHONY : main.i
+matrix.i: matrix.c.i
+.PHONY : matrix.i
 
 # target to preprocess a source file
-main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\zad3.dir\build.make CMakeFiles/zad3.dir/main.cpp.i
-.PHONY : main.cpp.i
+matrix.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\zad3.dir\build.make CMakeFiles/zad3.dir/matrix.c.i
+.PHONY : matrix.c.i
 
-main.s: main.cpp.s
-.PHONY : main.s
+matrix.s: matrix.c.s
+.PHONY : matrix.s
 
 # target to generate assembly for a file
-main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\zad3.dir\build.make CMakeFiles/zad3.dir/main.cpp.s
-.PHONY : main.cpp.s
+matrix.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\zad3.dir\build.make CMakeFiles/zad3.dir/matrix.c.s
+.PHONY : matrix.c.s
 
 # Help Target
 help:
@@ -161,9 +161,9 @@ help:
 	@echo ... edit_cache
 	@echo ... rebuild_cache
 	@echo ... zad3
-	@echo ... main.obj
-	@echo ... main.i
-	@echo ... main.s
+	@echo ... matrix.obj
+	@echo ... matrix.i
+	@echo ... matrix.s
 .PHONY : help
 
 
